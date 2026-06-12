@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Data
+*.zip
+*.pt
+*.pkl
+storage/
+
+# Training logs & checkpoints
+lightning_logs/
+lightning_logs_pretrained/
+*.log
+output_*.log.error
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

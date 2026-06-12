@@ -1,0 +1,7 @@
+model:
+  embedding_type: hybrid
+  pretrained_dim: 768
+  hidden_dim: 32
+  n_steps: 5
+  num_output_layers: 3
+  concat_all_absdf: true

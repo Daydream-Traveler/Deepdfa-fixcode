@@ -1,0 +1,40 @@
+name: deepdfa
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - cudatoolkit=11.8
+  - pip
+  - pip:
+    # Core ML
+    - --extra-index-url https://download.pytorch.org/whl/cu118
+    - torch==1.13.1+cu118
+    - dgl==1.1.2 -f https://data.dgl.ai/wheels/cu117/repo.html
+    - pytorch-lightning==1.7.7
+    - torchmetrics<0.11
+    - torchsampler
+    # Data
+    - numpy<2
+    - pandas
+    - scipy
+    - scikit-learn
+    - fastparquet
+    # NLP / pretrained models
+    - transformers>=4.25,<4.37
+    - sentencepiece
+    - tokenizers
+    # Lightning CLI deps
+    - jsonargparse[signatures]
+    - omegaconf<2.4
+    - antlr4-python3-runtime==4.9.*
+    # Misc (required by DeepDFA source)
+    - deepspeed
+    - nni
+    - silence-tensorflow
+    - captum
+    # Other
+    - tqdm
+    - networkx
+    - pexpect
+    - tree-sitter
+    - gdown
